@@ -24,7 +24,6 @@ on early-boot
     # If possible, move these permissions to ueventd.rc later.
     chown system system /dev/input/event4
     chown system system /dev/input/event5
-    chown system system /dev/input/event6
 
 on boot
     # stk3x1x proximity sensor permissions
